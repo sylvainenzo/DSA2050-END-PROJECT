@@ -10,7 +10,7 @@
 --   weather_daily    dataset D                                      one row per day
 --
 -- Keys
---   developments.tds        PRIMARY KEY (unique development ID)
+--   developments.tds        PRIMARY KEY (unique development identifier)
 --   bills_*.tds             FOREIGN KEY -> developments.tds
 --   bills_*.revenue_month   'YYYY-MM' -> weather_monthly.month, complaints_monthly.month
 --   bills_*.borough         -> complaints_monthly.borough
