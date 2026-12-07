@@ -433,22 +433,7 @@ make borough differences look real when they are not.
   another utility only where bills record reading status, zone sizes are known and incident
   logs exist.
 
----
 
-## AI assistance
-
-We used an AI assistant (Claude, by Anthropic) to draft starter code, SQL query structure and
-document templates, to explain methods, and to help draft the report.
-
-Every figure, number and statement comes from our own run of the notebooks on the downloaded
-data. We verified the work by re-running every notebook from a fresh clone, comparing each
-number in the report against the notebook output, reading every SQL query and cleaning rule,
-and checking row counts against the NYC Open Data portal. Interpretations and recommendations
-are the group's own, and each member can explain the methods and results in the oral defence.
-
-Full declaration in [`CONTRIBUTIONS.md`](CONTRIBUTIONS.md) and Section 12 of the report.
-
----
 
 ## Licences
 
