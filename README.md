@@ -27,7 +27,6 @@ answers that question, and it separates the two problems that look identical in 
 - [Roles and contributions](#roles-and-contributions)
 - [Methodological choices worth defending](#methodological-choices-worth-defending)
 - [Limitations](#limitations)
-- [AI assistance](#ai-assistance)
 - [Licences](#licences)
 
 ---
